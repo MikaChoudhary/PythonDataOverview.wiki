@@ -131,7 +131,7 @@ Or to concat columns horizontally:
 `pd.concat([df_1, df_2], axis=1)`
 
 
-###Combining DataFrames based on an Primary Key (Joins)
+### Combining DataFrames based on an Primary Key (Joins)
 Merging in Pandas works just like SQL. If you you have two DataFrames that share a key, perhaps a pizza ‘order_id’, you can perform inner, outer, left, right joins just like you would in SQL.
 
 `merged_df = df_1.merge(df_2, how='left', on='order_id')`
